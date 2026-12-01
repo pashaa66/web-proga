@@ -1,0 +1,9 @@
+﻿docker : unable to get image 'postgres:15-alpine': failed to connect to the docker API at npipe:////./pipe/dockerDeskto
+pLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The sy
+stem cannot find the file specified.
+строка:1 знак:1
++ docker compose up --build 2>&1 | Out-File -Encoding utf8 results\dock ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (unable to get i...file specified.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

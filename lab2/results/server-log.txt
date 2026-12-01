@@ -1,0 +1,6 @@
+INFO:     Started server process [14304]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18082 (Press CTRL+C to quit)
+C:\Users\Pavel\PythonProjects\web-proga\lab1\.venv\Lib\site-packages\fastapi\openapi\utils.py:303: UserWarning: Duplicate Operation ID debug_debug_delete for function debug at C:\Users\Pavel\PythonProjects\web-proga\lab2\app\main.py
+  warnings.warn(message, stacklevel=1)

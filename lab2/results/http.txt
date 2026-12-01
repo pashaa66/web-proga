@@ -1,0 +1,82 @@
+﻿GET /api/users
+HTTP/1.1 200 OK
+date: Tue, 01 Dec 2026 07:59:40 GMT
+server: uvicorn
+content-length: 2
+content-type: application/json
+
+[]
+POST /api/users
+HTTP/1.1 201 Created
+date: Tue, 01 Dec 2026 07:59:40 GMT
+server: uvicorn
+content-length: 51
+content-type: application/json
+location: /api/users/1
+
+{"name":"Alice","email":"alice@example.com","id":1}
+GET /api/users/1
+HTTP/1.1 200 OK
+date: Tue, 01 Dec 2026 07:59:40 GMT
+server: uvicorn
+content-length: 51
+content-type: application/json
+
+{"name":"Alice","email":"alice@example.com","id":1}
+PUT /api/users/1
+HTTP/1.1 200 OK
+date: Tue, 01 Dec 2026 07:59:40 GMT
+server: uvicorn
+content-length: 47
+content-type: application/json
+
+{"name":"Bob","email":"bob@example.com","id":1}
+GET /api/users
+HTTP/1.1 200 OK
+date: Tue, 01 Dec 2026 07:59:40 GMT
+server: uvicorn
+content-length: 49
+content-type: application/json
+
+[{"name":"Bob","email":"bob@example.com","id":1}]
+POST invalid
+HTTP/1.1 422 Unprocessable Entity
+date: Tue, 01 Dec 2026 07:59:40 GMT
+server: uvicorn
+content-length: 163
+content-type: application/json
+
+{"detail":[{"type":"missing","loc":["body","name"],"msg":"Field required","input":{}},{"type":"missing","loc":["body","email"],"msg":"Field required","input":{}}]}
+DELETE /api/users/1
+HTTP/1.1 204 No Content
+date: Tue, 01 Dec 2026 07:59:41 GMT
+server: uvicorn
+
+GET missing
+HTTP/1.1 404 Not Found
+date: Tue, 01 Dec 2026 07:59:41 GMT
+server: uvicorn
+content-length: 27
+content-type: application/json
+
+{"detail":"User not found"}
+PUT missing
+HTTP/1.1 404 Not Found
+date: Tue, 01 Dec 2026 07:59:41 GMT
+server: uvicorn
+content-length: 27
+content-type: application/json
+
+{"detail":"User not found"}
+DELETE missing
+HTTP/1.1 404 Not Found
+date: Tue, 01 Dec 2026 07:59:41 GMT
+server: uvicorn
+content-length: 27
+content-type: application/json
+
+{"detail":"User not found"}
+OpenAPI paths
+{"get":{"summary":"List Users","operationId":"list_users_api_users_get","responses":{"200":{"description":"Successful Response","content":"@{application/json=}"}}},"post":{"summary":"Create User","operationId":"create_user_api_users_post","requestBody":{"content":{"application/json":"@{schema=}"},"required":true},"responses":{"201":{"description":"Successful Response","content":"@{application/json=}"},"422":{"description":"Validation Error","content":"@{application/json=}"}}}}
+Swagger status
+200
