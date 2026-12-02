@@ -1,0 +1,20 @@
+﻿db-1   | 
+web-1  | INFO:     Started server process [1]
+db-1   | PostgreSQL Database directory appears to contain a database; Skipping initialization
+web-1  | INFO:     Waiting for application startup.
+db-1   | 
+db-1   | 2026-12-02 16:43:41.782 UTC [1] LOG:  starting PostgreSQL 15.19 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+web-1  | INFO:     Application startup complete.
+db-1   | 2026-12-02 16:43:41.782 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+web-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+web-1  | INFO:     172.20.0.1:38470 - "GET /health HTTP/1.1" 200 OK
+db-1   | 2026-12-02 16:43:41.782 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+db-1   | 2026-12-02 16:43:41.793 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+db-1   | 2026-12-02 16:43:41.804 UTC [29] LOG:  database system was shut down at 2026-12-02 16:43:20 UTC
+db-1   | 2026-12-02 16:43:41.814 UTC [1] LOG:  database system is ready to accept connections
+db-1   | 2026-12-02 16:43:48.562 UTC [56] ERROR:  duplicate key value violates unique constraint "users_email_key"
+db-1   | 2026-12-02 16:43:48.562 UTC [56] DETAIL:  Key (email)=(alice@example.com) already exists.
+db-1   | 2026-12-02 16:43:48.562 UTC [56] STATEMENT:  INSERT INTO users (name, email, password_hash) VALUES ($1, $2, $3) RETURNING id, name, email
+db-1   | 2026-12-02 16:43:49.016 UTC [68] ERROR:  duplicate key value violates unique constraint "users_email_key"
+db-1   | 2026-12-02 16:43:49.016 UTC [68] DETAIL:  Key (email)=(alice@example.com) already exists.
+db-1   | 2026-12-02 16:43:49.016 UTC [68] STATEMENT:  INSERT INTO users (name, email) VALUES ('Other', 'alice@example.com')

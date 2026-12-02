@@ -1,0 +1,75 @@
+﻿docker :  Image lab7-web Building 
+строка:1 знак:1
++ docker compose up --build -d 2>&1 | Out-File -Encoding utf8 results/d ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Image lab7-web Building :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+#1 [internal] load local bake definitions
+#1 reading from stdin 533B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 335B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 DONE 0.7s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 3.26kB 0.0s done
+#5 DONE 0.0s
+
+#6 [1/7] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#6 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.1s done
+#6 DONE 0.1s
+
+#7 [2/7] WORKDIR /app
+#7 CACHED
+
+#8 [3/7] COPY requirements.txt .
+#8 CACHED
+
+#9 [4/7] RUN pip install --no-cache-dir --default-timeout=180 --retries=5 -r requirements.txt
+#9 CACHED
+
+#10 [5/7] COPY app/ ./app/
+#10 CACHED
+
+#11 [6/7] COPY tests/ ./tests/
+#11 DONE 0.1s
+
+#12 [7/7] COPY pytest.ini .
+#12 DONE 0.1s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 0.2s done
+#13 exporting manifest sha256:54ed5cef8d1f3bc06187a9385b3b9994ce37e983fdd4b77239406145f3961a94 0.0s done
+#13 exporting config sha256:91dec9d92e64373aa785393e9ee2a8dcc3378127810564ab3fd922cee4fa15f1 0.0s done
+#13 exporting attestation manifest sha256:ccd8d237a33bd602a17588de0c0dc9575b820c56556289a572c62af7ab9cfd28 0.0s done
+#13 exporting manifest list sha256:e3b846ecf8adee5c218430a647bb74baab067765880b2032b2ce640b92a098bc
+#13 exporting manifest list sha256:e3b846ecf8adee5c218430a647bb74baab067765880b2032b2ce640b92a098bc 0.0s done
+#13 naming to docker.io/library/lab7-web:latest done
+#13 unpacking to docker.io/library/lab7-web:latest 0.1s done
+#13 DONE 0.5s
+
+#14 resolving provenance for metadata file
+#14 DONE 0.0s
+ Image lab7-web Built 
+ Network lab7_default Creating 
+ Network lab7_default Created 
+ Container lab7-db-1 Creating 
+ Container lab7-db-1 Created 
+ Container lab7-web-1 Creating 
+ Container lab7-web-1 Created 
+ Container lab7-db-1 Starting 
+ Container lab7-db-1 Started 
+ Container lab7-db-1 Waiting 
+ Container lab7-db-1 Healthy 
+ Container lab7-web-1 Starting 
+ Container lab7-web-1 Started 

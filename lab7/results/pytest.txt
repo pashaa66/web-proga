@@ -1,0 +1,40 @@
+﻿docker :  Container lab7-web-run-9af845f35371 Creating 
+строка:1 знак:156
++ ... ker-ps.txt; docker compose run --rm --no-deps -e RUN_DB_TESTS=1 web p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container lab7...35371 Creating :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container lab7-web-run-9af845f35371 Created 
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-8.4.2, pluggy-1.7.0
+rootdir: /app
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-6.2.1, anyio-4.15.1
+collected 8 items
+
+tests/test_auth.py ..                                                    [ 25%]
+tests/test_database.py .                                                 [ 37%]
+tests/test_service.py ....                                               [ 87%]
+tests/test_transactions.py .                                             [100%]
+
+=============================== warnings summary ===============================
+../usr/local/lib/python3.11/site-packages/fastapi/testclient.py:1
+  /usr/local/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.11.18-final-0 _______________
+
+Name                Stmts   Miss  Cover   Missing
+-------------------------------------------------
+app/config.py          14      0   100%
+app/main.py            96      4    96%   19-20, 69, 74
+app/models.py          25      2    92%   19, 27
+app/repository.py      61      8    87%   33-35, 44-48
+app/service.py         34      8    76%   12, 23-25, 32, 34-36
+-------------------------------------------------
+TOTAL                 230     22    90%
+========================= 8 passed, 1 warning in 2.32s =========================

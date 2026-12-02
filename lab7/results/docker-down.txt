@@ -1,0 +1,16 @@
+﻿docker :  Container lab7-web-1 Stopping 
+строка:1 знак:616
++ ... ile -Encoding utf8 results/http.txt; docker compose down 2>&1 | Out-F ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container lab7-web-1 Stopping :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container lab7-web-1 Stopped 
+ Container lab7-web-1 Removing 
+ Container lab7-web-1 Removed 
+ Container lab7-db-1 Stopping 
+ Container lab7-db-1 Stopped 
+ Container lab7-db-1 Removing 
+ Container lab7-db-1 Removed 
+ Network lab7_default Removing 
+ Network lab7_default Removed 

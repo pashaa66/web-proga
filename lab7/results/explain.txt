@@ -1,0 +1,11 @@
+﻿                                                          QUERY PLAN                                                           
+-------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using users_email_lower_idx on users  (cost=0.14..8.16 rows=1 width=770) (actual time=0.015..0.016 rows=0 loops=1)
+   Index Cond: (lower((email)::text) = 'alice@example.com'::text)
+   Buffers: shared hit=2
+ Planning:
+   Buffers: shared hit=84 read=10
+ Planning Time: 2.959 ms
+ Execution Time: 0.093 ms
+(7 rows)
+
